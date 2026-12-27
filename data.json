@@ -6515,61 +6515,6 @@
         }
       ]
     },
-    "tech:underground-flood-control-infrastructure-g-cans-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
-      "level": 9,
-      "explainer": "underground-flood-control-infrastructure-g-cans",
-      "explainer_text": {
-        "headline": "Tokyo sends river floodwater through a route under the city and pumps it into the Edogawa River.",
-        "caption": "Overflow is diverted 50 metres below ground, which reduces flood damage in the metropolitan area."
-      },
-      "description": [
-        "The Metropolitan Area Outer Underground Discharge Channel (G-Cans Project), completed in 2006, is the world's largest underground flood water diversion facility. Located 50 meters beneath Tokyo, it comprises five massive cylindrical shafts connected by tunnels leading to a pressure-adjusting water tank. This system can divert 200 cubic meters of floodwater per second from overflowing rivers into the Edogawa River, significantly reducing flood damage in the metropolitan area.",
-        "The G-Cans system has proven its efficacy, activating over 150 times and preventing billions in flood damage. Its pumps, powered by repurposed jet turbine engines, ensure rapid drainage. This \"invisible infrastructure\" approach, where massive investment is made in unseen systems, is a hallmark of Japanese engineering and is increasingly studied globally as urban flooding intensifies due to climate change.",
-        "While G-Cans remains unmatched in scale, similar underground flood control systems are being developed or studied internationally. Projects like the Bisagno river tunnel system in Genoa and the examination of flood risk governance in the Philippines highlight a growing global interest in subterranean solutions for water management, adapting Japan's model to different urban contexts."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1992-04",
-          "event": "Full-scale survey of the planned site for the outer underground discharge channel began, after the 1983 basin plan; the large-scale project was approved in 1992-04 and the detailed design study followed.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
-            "title": "首都圏外郭放水路 (Wikipedia)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1994-02-01",
-          "event": "The Public Works Research Institute published hydraulic model experiments on the channel's inlet drop shafts. They measured energy dissipation in free fall, losses under pressure flow, entrained air and noise, and used the results to select the shaft type (PWRI Technical Memorandum No. 3243).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://thesis.pwri.go.jp/public_detail/101177",
-            "title": "首都圏外郭放水路の流入立坑に関する水理模型実験 (Hydraulic Model Experiments of the Inlet Dropshafts for the Outer Metropolitan Diversion Tunnel)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2002-06",
-          "event": "Trial water passing began in the first section (about 3.3 km, shafts 1 to 3), and the pump station has operated since then, taking real flood water.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ktr.mlit.go.jp/edogawa/edogawa00352.html",
-            "title": "Edogawa River Office page on the outer underground discharge channel"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2006-06",
-          "event": "The whole 6.3 km channel with five shafts, pressure tank and pumps was completed and began full service.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
-            "title": "首都圏外郭放水路 (Wikipedia)"
-          }
-        }
-      ]
-    },
     "tech:urban-digital-twins-32f363e7-6078-4c77-bacb-aa34112f5d7e": {
       "level": 7,
       "explainer": "urban-digital-twins",
@@ -6941,6 +6886,73 @@
         }
       ]
     },
+    "tech:dynamic-wireless-charging-b5de0041-b2c5-401a-abf2-c4dbe707d6f9": {
+      "level": 6,
+      "explainer": "dynamic-wireless-charging",
+      "explainer_text": {
+        "headline": "Coils under the road switch on only beneath a passing vehicle and charge it in motion.",
+        "caption": "Trucks and buses can charge without stopping, so a route needs less battery on board."
+      },
+      "description": [
+        "Dynamic wireless charging addresses key barriers to electric vehicle adoption by embedding inductive charging coils directly into road surfaces. This technology enables vehicles to charge continuously while driving, eliminating the need for lengthy stops at static stations. Power is transferred wirelessly via electromagnetic induction between coils in the road and receivers on the vehicle's underside. Charging is typically segmented and activated only when a vehicle is present, optimizing energy use.",
+        "This system is particularly impactful for the transportation sector's decarbonization efforts. It allows for smaller, lighter battery packs in commercial vehicles like trucks and buses, extending their effective range and increasing payload capacity. For public transit, it enables continuous operation on electrified routes without disrupting schedules. The infrastructure also reduces reliance on extensive depot charging facilities, freeing up urban space and lowering capital expenditure for fleet electrification.",
+        "Several pilot programs and demonstration projects are validating the commercial feasibility of dynamic wireless charging, with initial deployments focusing on bus rapid transit and freight routes. Industry analysts see the most promise in applications with predictable, high-frequency movements over fixed routes, such as airport shuttles and port logistics. While initial infrastructure investment is significant, the total cost of ownership can be favorable for high-utilization commercial operations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1894-10",
+          "event": "US patent 527,857 (Hutin and Leblanc) describes powering a tramcar by induction: a secondary coil on the car picks up energy from the line wire acting as transformer primary.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US527857A/en",
+            "title": "US527857A - Hutin and Leblanc, converter system for electric railways"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "Prof. Don Otto of the University of Auckland proposes a vehicle powered by induction from road transmitters.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Inductive_charging",
+            "title": "Inductive charging"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1978",
+          "event": "Bolger, Kirsten and Ng at Lawrence Berkeley Laboratory implement an electric vehicle powered by inductive transfer (180 Hz, 20 kW) as part of the powered-roadway study.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Inductive_charging",
+            "title": "Inductive charging"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1981",
+          "event": "Livermore tests a converted VW on a 220 m test roadway with 50 m electrified, picking up power while moving.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://st.llnl.gov/news/look-back/powered-roadway-electric-vehicles",
+            "title": "The powered roadway for electric vehicles"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Projects in downtown Detroit and on the Central Florida Expressway near Orlando will soon test electrified roadways that can wirelessly charge EVs as they drive over them.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Wireless Inductive Vehicle Charging",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-644"
+        }
+      ]
+    },
     "tech:ai-surveillance-systems-fdc8f206-00cb-441f-b0ec-1229caba1193": {
       "level": 9,
       "explainer": "ai-surveillance-systems",
@@ -7028,70 +7040,110 @@
         }
       ]
     },
-    "tech:dynamic-wireless-charging-b5de0041-b2c5-401a-abf2-c4dbe707d6f9": {
-      "level": 6,
-      "explainer": "dynamic-wireless-charging",
+    "tech:vehicle-to-grid-v2g-ed5e0b8e-d999-4fea-8b0b-a05f73a56075": {
+      "level": 7,
+      "explainer": "vehicle-to-grid",
       "explainer_text": {
-        "headline": "Coils under the road switch on only beneath a passing vehicle and charge it in motion.",
-        "caption": "Trucks and buses can charge without stopping, so a route needs less battery on board."
+        "headline": "Bidirectional charging lets a parked EV send its stored power back to the grid.",
+        "caption": "Aggregated EV fleets can provide grid capacity without dedicated stationary batteries."
       },
       "description": [
-        "Dynamic wireless charging addresses key barriers to electric vehicle adoption by embedding inductive charging coils directly into road surfaces. This technology enables vehicles to charge continuously while driving, eliminating the need for lengthy stops at static stations. Power is transferred wirelessly via electromagnetic induction between coils in the road and receivers on the vehicle's underside. Charging is typically segmented and activated only when a vehicle is present, optimizing energy use.",
-        "This system is particularly impactful for the transportation sector's decarbonization efforts. It allows for smaller, lighter battery packs in commercial vehicles like trucks and buses, extending their effective range and increasing payload capacity. For public transit, it enables continuous operation on electrified routes without disrupting schedules. The infrastructure also reduces reliance on extensive depot charging facilities, freeing up urban space and lowering capital expenditure for fleet electrification.",
-        "Several pilot programs and demonstration projects are validating the commercial feasibility of dynamic wireless charging, with initial deployments focusing on bus rapid transit and freight routes. Industry analysts see the most promise in applications with predictable, high-frequency movements over fixed routes, such as airport shuttles and port logistics. While initial infrastructure investment is significant, the total cost of ownership can be favorable for high-utilization commercial operations."
+        "Vehicle-to-grid (V2G) relies on bidirectional charging, which lets electricity flow both into and out of an electric vehicle battery and turns the vehicle into an active grid asset. Bidirectional chargers use power electronics and inverters that convert DC battery power to AC compatible with the grid, while communication protocols and software manage charging and discharging. The software schedules charging and discharging based on grid conditions, electricity prices and owner preferences, and it responds to grid signals. The approach requires coordination between vehicle manufacturers, charging providers and grid operators.",
+        "V2G can provide frequency regulation, voltage support and peak demand management, and it can help utilities defer infrastructure upgrades. It can reduce reliance on fossil-fuel peaker plants and help integrate variable renewables such as solar and wind. Vehicles can absorb surplus renewable power, and aggregated fleets can discharge, which gives capacity without dedicated stationary batteries. Owners can earn revenue or cut electricity costs through V2G, demand response and ancillary service programmes. Parked vehicles can also serve as emergency backup power during outages for hospitals, shelters or neighbourhoods.",
+        "As of 2026, wide adoption of V2G remains at an early stage. Pilots and deployments exist across Europe, Asia and North America, ranging from commercial fleets to residential installations. School bus fleets are considered particularly promising because of predictable schedules, long idle periods, large batteries and daytime idling. Corporate vehicle fleets and ride-sharing services are exploring V2G to optimise operational costs and support the grid. Concerns about battery degradation from additional charge-discharge cycles are a barrier. Standardisation challenges across vehicle manufacturers, chargers and communication protocols also limit V2G. Utility rate structures and regulatory frameworks do not yet fully accommodate vehicle-based grid services, and grid infrastructure needs updating."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1894-10",
-          "event": "US patent 527,857 (Hutin and Leblanc) describes powering a tramcar by induction: a secondary coil on the car picks up energy from the line wire acting as transformer primary.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US527857A/en",
-            "title": "US527857A - Hutin and Leblanc, converter system for electric railways"
-          }
-        },
-        {
           "level": 2,
-          "reached_on": "1972",
-          "event": "Prof. Don Otto of the University of Auckland proposes a vehicle powered by induction from road transmitters.",
-          "confidence": "low",
+          "reached_on": "1997-09",
+          "event": "Kempton and Letendre (Univ. of Delaware) publish an analysis of electric vehicles supplying peak power to utilities, with calculations only and no experiment.",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Inductive_charging",
-            "title": "Inductive charging"
+            "url": "https://www.sciencedaily.com/releases/1997/09/970902061139.htm",
+            "title": "Electric vehicles could replace central utilities (University of Delaware release)"
           }
         },
         {
           "level": 3,
-          "reached_on": "1978",
-          "event": "Bolger, Kirsten and Ng at Lawrence Berkeley Laboratory implement an electric vehicle powered by inductive transfer (180 Hz, 20 kW) as part of the powered-roadway study.",
+          "reached_on": "2000-08",
+          "event": "AC Propulsion tests the first vehicle power electronics built for vehicle-to-grid use.",
           "confidence": "low",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Inductive_charging",
-            "title": "Inductive charging"
+            "url": "https://www1.udel.edu/V2G/docs/V2G-PUF-LetendKemp2002.pdf",
+            "title": "The V2G Concept: A New Model for Power? (Letendre and Kempton, Public Utilities Fortnightly, 2002)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2002-12",
+          "event": "AC Propulsion tests a VW Beetle EV with a bidirectional grid interface and wireless dispatch on grid-regulation power profiles, 227 hours grid-connected, for the California Air Resources Board.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www1.udel.edu/V2G/Reports.html",
+            "title": "Reports on V2G (Brooks 2002 final report, CARB contract 01-313)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2003-12",
+          "event": "AC Propulsion's plug-in hybrid prototype with V2G power flow is tested stationary and on the road for 6,000 miles, with grid power export and remote control via wireless internet.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www1.udel.edu/V2G/Reports.html",
+            "title": "Reports on V2G (Gage 2003 final report, CARB grant ICAT 01-2)"
           }
         },
         {
           "level": 6,
-          "reached_on": "1981",
-          "event": "Livermore tests a converted VW on a 220 m test roadway with 50 m electrified, picking up power while moving.",
+          "reached_on": "2007-11",
+          "event": "University of Delaware shows a V2G prototype car (built by AC Propulsion) working with the grid operator in public demos at FERC and then PJM.",
           "confidence": "medium",
           "source": {
-            "url": "https://st.llnl.gov/news/look-back/powered-roadway-electric-vehicles",
-            "title": "The powered roadway for electric vehicles"
+            "url": "https://www1.udel.edu/PR/UDaily/2008/nov/car112807.html",
+            "title": "UDaily, 2007-11-28: V2G car demonstration at PJM"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-08",
+          "event": "Ten electric cars with V2G charging stations run by fleet operator Frederiksberg Forsyning provide V2G services in Frederiksberg, Denmark (Parker project, with Nuvve, Nissan, Enel).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.udel.edu/udaily/2016/august/vehicle-to-grid-denmark/",
+            "title": "UD-developed V2G technology launches in Denmark"
           }
         }
       ],
       "forecasts": [
         {
           "year": 2023,
-          "statement": "Projects in downtown Detroit and on the Central Florida Expressway near Orlando will soon test electrified roadways that can wirelessly charge EVs as they drive over them.",
-          "verdict": "renamed",
+          "statement": "For the first time, EVs have the ability to store and transfer energy back to the grid as municipalities begin to explore and invest in vehicle-to-grid (V2G) technology.",
+          "verdict": "persisted",
           "about": {
-            "title": "Wireless Inductive Vehicle Charging",
+            "title": "Bidirectional Charging",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-644"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-375"
+        },
+        {
+          "year": 2024,
+          "statement": "Electric vehicles with bidirectional charging capabilities present an exciting frontier.",
+          "verdict": null,
+          "about": {
+            "title": "Bidirectional Charging",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-397"
+        },
+        {
+          "year": 2025,
+          "statement": "Bidirectional charging is shifting EVs from mere transportation tools to dynamic energy assets.",
+          "verdict": null,
+          "about": {
+            "title": "Bidirectional Charging",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-387"
         }
       ]
     },
@@ -7202,110 +7254,58 @@
         }
       ]
     },
-    "tech:vehicle-to-grid-v2g-ed5e0b8e-d999-4fea-8b0b-a05f73a56075": {
-      "level": 7,
-      "explainer": "vehicle-to-grid",
+    "tech:underground-flood-control-infrastructure-g-cans-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
+      "level": 9,
+      "explainer": "underground-flood-control-infrastructure-g-cans",
       "explainer_text": {
-        "headline": "Bidirectional charging lets a parked EV send its stored power back to the grid.",
-        "caption": "Aggregated EV fleets can provide grid capacity without dedicated stationary batteries."
+        "headline": "Tokyo sends river floodwater through a route under the city and pumps it into the Edogawa River.",
+        "caption": "Overflow is diverted 50 metres below ground, which reduces flood damage in the metropolitan area."
       },
       "description": [
-        "Vehicle-to-grid (V2G) relies on bidirectional charging, which lets electricity flow both into and out of an electric vehicle battery and turns the vehicle into an active grid asset. Bidirectional chargers use power electronics and inverters that convert DC battery power to AC compatible with the grid, while communication protocols and software manage charging and discharging. The software schedules charging and discharging based on grid conditions, electricity prices and owner preferences, and it responds to grid signals. The approach requires coordination between vehicle manufacturers, charging providers and grid operators.",
-        "V2G can provide frequency regulation, voltage support and peak demand management, and it can help utilities defer infrastructure upgrades. It can reduce reliance on fossil-fuel peaker plants and help integrate variable renewables such as solar and wind. Vehicles can absorb surplus renewable power, and aggregated fleets can discharge, which gives capacity without dedicated stationary batteries. Owners can earn revenue or cut electricity costs through V2G, demand response and ancillary service programmes. Parked vehicles can also serve as emergency backup power during outages for hospitals, shelters or neighbourhoods.",
-        "As of 2026, wide adoption of V2G remains at an early stage. Pilots and deployments exist across Europe, Asia and North America, ranging from commercial fleets to residential installations. School bus fleets are considered particularly promising because of predictable schedules, long idle periods, large batteries and daytime idling. Corporate vehicle fleets and ride-sharing services are exploring V2G to optimise operational costs and support the grid. Concerns about battery degradation from additional charge-discharge cycles are a barrier. Standardisation challenges across vehicle manufacturers, chargers and communication protocols also limit V2G. Utility rate structures and regulatory frameworks do not yet fully accommodate vehicle-based grid services, and grid infrastructure needs updating."
+        "The Metropolitan Area Outer Underground Discharge Channel (G-Cans Project), completed in 2006, is the world's largest underground flood water diversion facility. Located 50 meters beneath Tokyo, it comprises five massive cylindrical shafts connected by tunnels leading to a pressure-adjusting water tank. This system can divert 200 cubic meters of floodwater per second from overflowing rivers into the Edogawa River, significantly reducing flood damage in the metropolitan area.",
+        "The G-Cans system has proven its efficacy, activating over 150 times and preventing billions in flood damage. Its pumps, powered by repurposed jet turbine engines, ensure rapid drainage. This \"invisible infrastructure\" approach, where massive investment is made in unseen systems, is a hallmark of Japanese engineering and is increasingly studied globally as urban flooding intensifies due to climate change.",
+        "While G-Cans remains unmatched in scale, similar underground flood control systems are being developed or studied internationally. Projects like the Bisagno river tunnel system in Genoa and the examination of flood risk governance in the Philippines highlight a growing global interest in subterranean solutions for water management, adapting Japan's model to different urban contexts."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1997-09",
-          "event": "Kempton and Letendre (Univ. of Delaware) publish an analysis of electric vehicles supplying peak power to utilities, with calculations only and no experiment.",
-          "confidence": "medium",
+          "reached_on": "1992-04",
+          "event": "Full-scale survey of the planned site for the outer underground discharge channel began, after the 1983 basin plan; the large-scale project was approved in 1992-04 and the detailed design study followed.",
+          "confidence": "low",
           "source": {
-            "url": "https://www.sciencedaily.com/releases/1997/09/970902061139.htm",
-            "title": "Electric vehicles could replace central utilities (University of Delaware release)"
+            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
+            "title": "首都圏外郭放水路 (Wikipedia)"
           }
         },
         {
           "level": 3,
-          "reached_on": "2000-08",
-          "event": "AC Propulsion tests the first vehicle power electronics built for vehicle-to-grid use.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www1.udel.edu/V2G/docs/V2G-PUF-LetendKemp2002.pdf",
-            "title": "The V2G Concept: A New Model for Power? (Letendre and Kempton, Public Utilities Fortnightly, 2002)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2002-12",
-          "event": "AC Propulsion tests a VW Beetle EV with a bidirectional grid interface and wireless dispatch on grid-regulation power profiles, 227 hours grid-connected, for the California Air Resources Board.",
+          "reached_on": "1994-02-01",
+          "event": "The Public Works Research Institute published hydraulic model experiments on the channel's inlet drop shafts. They measured energy dissipation in free fall, losses under pressure flow, entrained air and noise, and used the results to select the shaft type (PWRI Technical Memorandum No. 3243).",
           "confidence": "medium",
           "source": {
-            "url": "https://www1.udel.edu/V2G/Reports.html",
-            "title": "Reports on V2G (Brooks 2002 final report, CARB contract 01-313)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2003-12",
-          "event": "AC Propulsion's plug-in hybrid prototype with V2G power flow is tested stationary and on the road for 6,000 miles, with grid power export and remote control via wireless internet.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www1.udel.edu/V2G/Reports.html",
-            "title": "Reports on V2G (Gage 2003 final report, CARB grant ICAT 01-2)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007-11",
-          "event": "University of Delaware shows a V2G prototype car (built by AC Propulsion) working with the grid operator in public demos at FERC and then PJM.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www1.udel.edu/PR/UDaily/2008/nov/car112807.html",
-            "title": "UDaily, 2007-11-28: V2G car demonstration at PJM"
+            "url": "https://thesis.pwri.go.jp/public_detail/101177",
+            "title": "首都圏外郭放水路の流入立坑に関する水理模型実験 (Hydraulic Model Experiments of the Inlet Dropshafts for the Outer Metropolitan Diversion Tunnel)"
           }
         },
         {
           "level": 7,
-          "reached_on": "2016-08",
-          "event": "Ten electric cars with V2G charging stations run by fleet operator Frederiksberg Forsyning provide V2G services in Frederiksberg, Denmark (Parker project, with Nuvve, Nissan, Enel).",
+          "reached_on": "2002-06",
+          "event": "Trial water passing began in the first section (about 3.3 km, shafts 1 to 3), and the pump station has operated since then, taking real flood water.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.udel.edu/udaily/2016/august/vehicle-to-grid-denmark/",
-            "title": "UD-developed V2G technology launches in Denmark"
+            "url": "https://www.ktr.mlit.go.jp/edogawa/edogawa00352.html",
+            "title": "Edogawa River Office page on the outer underground discharge channel"
           }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "For the first time, EVs have the ability to store and transfer energy back to the grid as municipalities begin to explore and invest in vehicle-to-grid (V2G) technology.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Bidirectional Charging",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-375"
         },
         {
-          "year": 2024,
-          "statement": "Electric vehicles with bidirectional charging capabilities present an exciting frontier.",
-          "verdict": null,
-          "about": {
-            "title": "Bidirectional Charging",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-397"
-        },
-        {
-          "year": 2025,
-          "statement": "Bidirectional charging is shifting EVs from mere transportation tools to dynamic energy assets.",
-          "verdict": null,
-          "about": {
-            "title": "Bidirectional Charging",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-387"
+          "level": 8,
+          "reached_on": "2006-06",
+          "event": "The whole 6.3 km channel with five shafts, pressure tank and pumps was completed and began full service.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
+            "title": "首都圏外郭放水路 (Wikipedia)"
+          }
         }
       ]
     }
