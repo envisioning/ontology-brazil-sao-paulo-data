@@ -5292,80 +5292,6 @@
     }
   ],
   "research": {
-    "tech:algorithmic-bias-detection-19ea0773-ec40-4d75-ae68-509790199806": {
-      "level": 8,
-      "explainer": "algorithmic-bias-detection",
-      "explainer_text": {
-        "headline": "Testing each group separately shows whom a verification system wrongly turns away.",
-        "caption": "The gap can surface before large-scale deployment, so teams can refine the model, adjust thresholds or add human oversight."
-      },
-      "description": [
-        "Bias detection runs a model on diverse datasets and scores the results separately for each demographic group. A confusion matrix, a table of right and wrong decisions, shows each group's rate of false rejections and false acceptances. Statistical parity tests compare how often each group receives a given outcome.",
-        "The job is to show whom a system wrongly turns away or lets through, ideally before wide release. With that evidence, a team can retrain the model, adjust its decision thresholds or have people check its decisions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996-01",
-          "event": "CHI '95 workshop report defines a biased computer technology as one that systematically and unfairly discriminates, and names preexisting, technical and emergent bias.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://homepages.cwi.nl/~steven/sigchi/bulletin/1996.1/friedman.html",
-            "title": "Minimizing bias in computer systems (CHI '95 workshop report)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2003-03",
-          "event": "NIST's Face Recognition Vendor Test 2002 measured commercial face recognition performance by demographic group and found that males are easier to recognize than females and older people easier than younger ones.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nist.gov/publications/face-recognition-vendor-test-2002-evaluation-report",
-            "title": "Face Recognition Vendor Test 2002: Evaluation Report"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-10",
-          "event": "FairTest, a tool that tests data-driven applications for unwarranted associations with race or gender, was applied to four applications and found uneven error rates and offensive labels.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1510.02377",
-            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-02-23",
-          "event": "Gender Shades audited three commercial gender classifiers by skin type and gender and found error rates up to 34.7% for darker-skinned women.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
-            "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-05-02",
-          "event": "Facebook reported that it had used its Fairness Flow bias tool on its own job recommendation system and had integrated it into its internal machine-learning platform for engineers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.theringer.com/2018/05/03/tech/facebook-f8-ethics-ai-scandal",
-            "title": "Facebook's Future Is Dogged by Its Recent History"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-09-19",
-          "event": "IBM launched a paid cloud service that monitors AI systems at run time to detect bias and explain automated decisions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2018/09/19/ibm-launches-cloud-tool-to-detect-ai-bias-and-explain-automated-decisions/",
-            "title": "IBM launches cloud tool to detect AI bias and explain automated decisions"
-          }
-        }
-      ]
-    },
     "tech:green-road-0406bcc1-d94f-4cf0-b99c-1df959f616de": {
       "level": 8,
       "explainer": "green-road",
@@ -5374,6 +5300,8 @@
         "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Crossbars and similar shaping of the road steer rain off the surface toward ditches, retention ponds or old gravel pits beside it. There the water is held for later use or soaks into the soil and refills groundwater.",
         "Green roads are meant to reduce flooding and waterlogging while saving water for dry periods. Unlike a road that only drains water away, they can supply irrigation for nearby fields."
       ],
@@ -5440,6 +5368,8 @@
         "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the irrigation network track temperature and soil moisture, and a controller combines these readings with weather data. It releases water through sprinklers, misters or drip lines, for example during a heat event. As water evaporates from pavement, soil or plants, it carries heat away.",
         "Cities use water this way to ease the urban heat island, their extra warmth compared with surrounding land, and to keep vegetation alive. The limit is water itself: the cooling depends on a steady supply of suitable quality."
       ],
@@ -5516,6 +5446,8 @@
         "caption": "Utilities can pinpoint leaks in their existing networks and lose less treated water."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 24% of large US drinking water utilities.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Acoustic sensors fixed to pipes record sound, and a trained model separates the noise of a leak from other noise. Other methods analyze readings from sensors across the network, or search satellite radar images for moisture from leaking pipes. The software flags suspect places, and crews check them on the ground.",
         "Utilities use it to find leaks that never reach the surface, so they can repair them and lose less treated water. Pipe size, material and surrounding soil change the signals, so a method does not perform equally well everywhere."
       ],
@@ -5570,6 +5502,8 @@
         "caption": "Movement through public space can be followed from place to place, which raises serious questions about privacy and civil liberties."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 42.6% of 176 independent countries worldwide.",
+        "No record yet: Cost, Dependencies.",
         "Cameras and networked sensors in streets, transport and commercial sites feed one surveillance platform. Computer vision identifies people by features such as their face or way of walking, and tracks vehicles. The platform then links these separate readings into a track for each person and analyzes patterns of behavior.",
         "Police, traffic managers and retailers can use the linked record to follow movement from place to place, which separate cameras and sensors do not show alone. The limit is built into the design: watching for safety means watching everyone in view, at the cost of their privacy."
       ],
@@ -5678,80 +5612,6 @@
         }
       ]
     },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "An automatic train operation system uses sensors and real-time positioning to track the train and watch the line ahead. Artificial intelligence detects obstacles and controls speed and braking. With moving block signaling, each train is surrounded by a safety zone that travels with it, replacing fixed sections of track.",
-        "Driverless running is meant to fit more trains onto existing track, keep timetables more precise and ease driver shortages. The hard limit is the open mainline: the system must cope with mixed traffic, weather, level crossings and shared infrastructure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1883",
-          "event": "Fleeming Jenkin's address 'On Telpherage' set out the principle of moving electric vehicles with no control from on board, as trains with no drivers or guards.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.gutenberg.org/cache/epub/9163/pg9163-images.html",
-            "title": "Scientific American Supplement, December 29, 1883: On Telpherage"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1911",
-          "event": "Plans were agreed for a London Post Office underground railway that was to be a fully automatic electric railway from the outset.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://railwaymagazine.co.uk/?p=14596",
-            "title": "Mail Rail history article"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1914",
-          "event": "The London Post Office built an experimental track on Plumstead Marshes and ran a test train for its crewless automatic electric railway before the First World War stopped the work.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://railwaymagazine.co.uk/?p=14596",
-            "title": null
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
-        }
-      ]
-    },
     "tech:biometric-identification-systems-9e7af2dd-e18b-4446-b20b-064dafe425ab": {
       "level": 8,
       "explainer": "biometric-identification-systems",
@@ -5760,6 +5620,8 @@
         "caption": "Identity stays tied to the person, and combining markers such as fingerprint, iris and face makes spoofing harder."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 72.5% of 193 ICAO Member States.",
+        "No record yet: Dependencies.",
         "A sensor, such as a camera or fingerprint scanner, records a trait and converts it into a mathematical template. Matching software compares that template with one enrolled record to verify an identity, or searches many records to find a person. Combining several traits improves accuracy and makes spoofing harder.",
         "These systems tie identity to a person's body instead of a password or card, for tasks such as unlocking phones and checking travelers. Their limit is that fake traits, including masks and deepfakes, can deceive them."
       ],
@@ -5911,6 +5773,8 @@
     "tech:dengue-vaccines-f305a934-146c-4103-bee1-6a5741889e3f": {
       "level": 9,
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Most dengue vaccines contain live but weakened viruses that cannot easily cause disease. The immune system responds to them and learns to recognize dengue. Because there are four types of the virus, a vaccine aims to cover all of them at once.",
         "Vaccination lowers the risk of falling ill and of severe disease, working alongside mosquito control without replacing it. Protection is partial and differs with the virus type and with whether a person has had dengue before."
       ],
@@ -5975,6 +5839,8 @@
         "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A citizen or business signs in to a web or mobile portal with a digital ID and files a request. A secure data-exchange layer lets agencies share records, so people give the same information only once. Payment systems can collect fees and send benefits directly.",
         "These services take the place of paper forms and separate office visits for tasks such as filing taxes, registering civil events or claiming benefits. An online channel by its nature shuts out people who cannot get or use a connection, so they need an offline alternative."
       ],
@@ -6051,6 +5917,8 @@
         "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
       },
       "description": [
+        "It works in real use, and early adopters use it: 1.5% of global total electricity consumption.",
+        "No record yet: Barriers.",
         "Inside a hyperscale AI data center, servers pair central processors with accelerators, such as graphics processing units, that handle the model calculations. Fast networks let thousands of these chips work together, while storage holds the data. Power equipment and backup supplies feed the machines, and cooling systems carry away their heat.",
         "The site concentrates enough computing to train large models and to answer requests from those already trained. Its densely packed chips turn large amounts of electricity into heat, so the computing it can hold depends on the power supplied and the heat removed."
       ],
@@ -6187,6 +6055,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6263,6 +6133,8 @@
         "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
         "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
       ],
@@ -6369,6 +6241,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6437,9 +6311,87 @@
         }
       ]
     },
+    "tech:algorithmic-bias-detection-19ea0773-ec40-4d75-ae68-509790199806": {
+      "level": 8,
+      "explainer": "algorithmic-bias-detection",
+      "explainer_text": {
+        "headline": "Testing each group separately shows whom a verification system wrongly turns away.",
+        "caption": "The gap can surface before large-scale deployment, so teams can refine the model, adjust thresholds or add human oversight."
+      },
+      "description": [
+        "It works in real use, and it is in mainstream use: 27% of enterprise-scale organizations surveyed globally.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Bias detection runs a model on diverse datasets and scores the results separately for each demographic group. A confusion matrix, a table of right and wrong decisions, shows each group's rate of false rejections and false acceptances. Statistical parity tests compare how often each group receives a given outcome.",
+        "The job is to show whom a system wrongly turns away or lets through, ideally before wide release. With that evidence, a team can retrain the model, adjust its decision thresholds or have people check its decisions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996-01",
+          "event": "CHI '95 workshop report defines a biased computer technology as one that systematically and unfairly discriminates, and names preexisting, technical and emergent bias.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://homepages.cwi.nl/~steven/sigchi/bulletin/1996.1/friedman.html",
+            "title": "Minimizing bias in computer systems (CHI '95 workshop report)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2003-03",
+          "event": "NIST's Face Recognition Vendor Test 2002 measured commercial face recognition performance by demographic group and found that males are easier to recognize than females and older people easier than younger ones.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nist.gov/publications/face-recognition-vendor-test-2002-evaluation-report",
+            "title": "Face Recognition Vendor Test 2002: Evaluation Report"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2015-10",
+          "event": "FairTest, a tool that tests data-driven applications for unwarranted associations with race or gender, was applied to four applications and found uneven error rates and offensive labels.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1510.02377",
+            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-02-23",
+          "event": "Gender Shades audited three commercial gender classifiers by skin type and gender and found error rates up to 34.7% for darker-skinned women.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+            "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-05-02",
+          "event": "Facebook reported that it had used its Fairness Flow bias tool on its own job recommendation system and had integrated it into its internal machine-learning platform for engineers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.theringer.com/2018/05/03/tech/facebook-f8-ethics-ai-scandal",
+            "title": "Facebook's Future Is Dogged by Its Recent History"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-09-19",
+          "event": "IBM launched a paid cloud service that monitors AI systems at run time to detect bias and explain automated decisions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/2018/09/19/ibm-launches-cloud-tool-to-detect-ai-bias-and-explain-automated-decisions/",
+            "title": "IBM launches cloud tool to detect AI bias and explain automated decisions"
+          }
+        }
+      ]
+    },
     "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
       "level": 9,
       "description": [
+        "It is fully proven, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Inlet shafts take water that a river or sewer cannot carry and drop it into a large tunnel or reservoir deep below the streets. The water is held there or moved elsewhere. After the peak passes, pumps send it to a river or a treatment plant.",
         "Building downward adds drainage capacity where the land above is already occupied. The volume is fixed, so sewers overflow again once the tunnel is full. Streets can also still flood when rain exceeds what the older local sewers can take in."
       ],
@@ -6506,6 +6458,238 @@
         }
       ]
     },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "An automatic train operation system uses sensors and real-time positioning to track the train and watch the line ahead. Artificial intelligence detects obstacles and controls speed and braking. With moving block signaling, each train is surrounded by a safety zone that travels with it, replacing fixed sections of track.",
+        "Driverless running is meant to fit more trains onto existing track, keep timetables more precise and ease driver shortages. The hard limit is the open mainline: the system must cope with mixed traffic, weather, level crossings and shared infrastructure."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1883",
+          "event": "Fleeming Jenkin's address 'On Telpherage' set out the principle of moving electric vehicles with no control from on board, as trains with no drivers or guards.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/9163/pg9163-images.html",
+            "title": "Scientific American Supplement, December 29, 1883: On Telpherage"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1911",
+          "event": "Plans were agreed for a London Post Office underground railway that was to be a fully automatic electric railway from the outset.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://railwaymagazine.co.uk/?p=14596",
+            "title": "Mail Rail history article"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1914",
+          "event": "The London Post Office built an experimental track on Plumstead Marshes and ran a test train for its crewless automatic electric railway before the First World War stopped the work.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://railwaymagazine.co.uk/?p=14596",
+            "title": null
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
+    "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c": {
+      "level": 8,
+      "explainer": "smart-city-infrastructure-networks",
+      "explainer_text": {
+        "headline": "A shared network lets separate city systems respond to an emergency together.",
+        "caption": "City management can move from reacting toward predicting problems, though widespread adoption is still developing."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "A smart city network links sensors and city systems through fiber, cellular connections and protocols for connected devices. Readings on traffic, energy use or air quality flow to shared platforms, while some processing happens near the sensors. Common protocols and open programming interfaces let old and new systems read each other's data.",
+        "Such a network lets departments that otherwise work separately respond together, for example by rerouting traffic and public transport during an emergency. The limit is interoperability: a system that cannot exchange data with the others stays outside the shared picture."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1999-08",
+          "event": "Digital City Kyoto Experiment Forum formed by universities, local government and companies. Demonstration experiments began that combined real-time sensor data (bus positions from over 300 sensors on 600+ buses, traffic, weather, fire station video) in one city information layer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_City_Kyoto",
+            "title": "Digital City Kyoto"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2006-09",
+          "event": "New York City awarded its citywide wireless network after a pilot implementation in lower Manhattan in which equipment was tested; the network was meant to serve first responders, transportation staff and other city agencies.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.govcon.com/doc/northrop-grumman-wins-500m-new-york-city-broa-0001",
+            "title": "Northrop Grumman Wins $500M New York City Broadband Contract"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-06-06",
+          "event": "IBM released the Intelligent Operations Center for Smarter Cities as a product that gives a unified real-time view across city departments and agencies. Pricing depends on integration scope and city size.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/infrastructure/2011/06/ibm-puts-its-smart-city-technology-in-one-package/282820",
+            "title": "IBM puts its 'smart city' technology in one package"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Smart infrastructure becomes mainstream from 2025 onward (open-ended band)",
+          "verdict": null,
+          "about": {
+            "title": "Smart infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-094"
+        }
+      ]
+    },
+    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
+      "level": 8,
+      "explainer": "digital-twin-water-networks",
+      "explainer_text": {
+        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
+        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
+        "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1936-11",
+          "event": "Hardy Cross at the University of Illinois publishes an iterative method for calculating flows in pipe networks, the principle behind computer models of water distribution.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hardy_Cross_method",
+            "title": "Hardy Cross method"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1975",
+          "event": "Fallside and Perry propose on-line hierarchical control of a water supply network on a central computer, with pumping control, demand forecasting and anomalous-load detection, linked to the plant by telemetry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1049/piee.1975.0121",
+            "title": "Hierarchial model for water-supply-system control"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1984",
+          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
+            "title": "On-line monitoring of water distribution networks"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1989-07",
+          "event": "Coulbeck and Orr report a real-time control scheme with complete system simulation, implemented as part of the management facility of a UK city water distribution network.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://api.openaire.eu/search/publications?doi=10.1016/S1474-6670(17)54416-X&format=json",
+            "title": "Real-Time Optimized Control of a Water Distribution System"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
+            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
+            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
     "tech:ai-transit-signal-priority-adaptive-countdowns-a383431d-f04c-43fe-87d5-7605e524f7cd": {
       "level": 8,
       "explainer": "ai-transit-signal-priority-adaptive-countdowns",
@@ -6514,6 +6698,8 @@
         "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 13% of U.S. public transit management agencies surveyed.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The signal priority system takes in live vehicle positions, intersection camera counts and transit schedules. Predictive models estimate when a bus, tram or emergency vehicle reaches a junction. The controller then holds a green light longer or triggers one early. Connected vehicles can also receive countdowns that show the signal phase and the time left in it.",
         "The aim is to keep public transit on schedule and cut idling without building new roads, unlike fixed timing plans that ignore where vehicles are. Its built-in limit is that green time at a junction is shared, so favoring one approach can lengthen queues on cross streets."
       ],
@@ -6578,6 +6764,8 @@
         "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 13% of U.S. public transit management agencies surveyed.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The signal priority system takes in live vehicle positions, intersection camera counts and transit schedules. Predictive models estimate when a bus, tram or emergency vehicle reaches a junction. The controller then holds a green light longer or triggers one early. Connected vehicles can also receive countdowns that show the signal phase and the time left in it.",
         "The aim is to keep public transit on schedule and cut idling without building new roads, unlike fixed timing plans that ignore where vehicles are. Its built-in limit is that green time at a junction is shared, so favoring one approach can lengthen queues on cross streets."
       ],
@@ -6634,148 +6822,6 @@
         }
       ]
     },
-    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
-      "explainer": "digital-twin-water-networks",
-      "explainer_text": {
-        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
-        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
-      },
-      "description": [
-        "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
-        "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1936-11",
-          "event": "Hardy Cross at the University of Illinois publishes an iterative method for calculating flows in pipe networks, the principle behind computer models of water distribution.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hardy_Cross_method",
-            "title": "Hardy Cross method"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1975",
-          "event": "Fallside and Perry propose on-line hierarchical control of a water supply network on a central computer, with pumping control, demand forecasting and anomalous-load detection, linked to the plant by telemetry.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1049/piee.1975.0121",
-            "title": "Hierarchial model for water-supply-system control"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1984",
-          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
-            "title": "On-line monitoring of water distribution networks"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1989-07",
-          "event": "Coulbeck and Orr report a real-time control scheme with complete system simulation, implemented as part of the management facility of a UK city water distribution network.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://api.openaire.eu/search/publications?doi=10.1016/S1474-6670(17)54416-X&format=json",
-            "title": "Real-Time Optimized Control of a Water Distribution System"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
-            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
-    "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c": {
-      "level": 8,
-      "explainer": "smart-city-infrastructure-networks",
-      "explainer_text": {
-        "headline": "A shared network lets separate city systems respond to an emergency together.",
-        "caption": "City management can move from reacting toward predicting problems, though widespread adoption is still developing."
-      },
-      "description": [
-        "A smart city network links sensors and city systems through fiber, cellular connections and protocols for connected devices. Readings on traffic, energy use or air quality flow to shared platforms, while some processing happens near the sensors. Common protocols and open programming interfaces let old and new systems read each other's data.",
-        "Such a network lets departments that otherwise work separately respond together, for example by rerouting traffic and public transport during an emergency. The limit is interoperability: a system that cannot exchange data with the others stays outside the shared picture."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1999-08",
-          "event": "Digital City Kyoto Experiment Forum formed by universities, local government and companies. Demonstration experiments began that combined real-time sensor data (bus positions from over 300 sensors on 600+ buses, traffic, weather, fire station video) in one city information layer.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_City_Kyoto",
-            "title": "Digital City Kyoto"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2006-09",
-          "event": "New York City awarded its citywide wireless network after a pilot implementation in lower Manhattan in which equipment was tested; the network was meant to serve first responders, transportation staff and other city agencies.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.govcon.com/doc/northrop-grumman-wins-500m-new-york-city-broa-0001",
-            "title": "Northrop Grumman Wins $500M New York City Broadband Contract"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2011-06-06",
-          "event": "IBM released the Intelligent Operations Center for Smarter Cities as a product that gives a unified real-time view across city departments and agencies. Pricing depends on integration scope and city size.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://route-fifty.com/infrastructure/2011/06/ibm-puts-its-smart-city-technology-in-one-package/282820",
-            "title": "IBM puts its 'smart city' technology in one package"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Smart infrastructure becomes mainstream from 2025 onward (open-ended band)",
-          "verdict": null,
-          "about": {
-            "title": "Smart infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-094"
-        }
-      ]
-    },
     "tech:humanoid-robots-39f65690-be4f-4e5e-a8f6-b416c8f06a14": {
       "level": 6,
       "explainer": "humanoid-robots",
@@ -6784,6 +6830,7 @@
         "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
         "Cameras and force sensors tell a humanoid robot what surrounds it and how hard it is gripping. AI models, trained on human demonstrations and in simulation, turn a task or spoken instruction into planned movements. Motors in the torso, arms and legs carry these out, while some designs move on wheels instead.",
         "Such robots are meant for repetitive or dangerous work, such as moving parts and inspection, without rebuilding the workplace around a fixed machine. For two-legged designs the limit is balance: the body must stay upright while it walks and carries loads, especially near people."
       ],
@@ -6860,6 +6907,7 @@
         "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
         "Cameras and force sensors tell a humanoid robot what surrounds it and how hard it is gripping. AI models, trained on human demonstrations and in simulation, turn a task or spoken instruction into planned movements. Motors in the torso, arms and legs carry these out, while some designs move on wheels instead.",
         "Such robots are meant for repetitive or dangerous work, such as moving parts and inspection, without rebuilding the workplace around a fixed machine. For two-legged designs the limit is balance: the body must stay upright while it walks and carries loads, especially near people."
       ],
@@ -6928,9 +6976,119 @@
         }
       ]
     },
+    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+      "level": 8,
+      "explainer": "digital-twin-cities-regions",
+      "explainer_text": {
+        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
+        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
+        "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1999",
+          "event": "Ishida and colleagues propose Digital City Kyoto: an information layer combining web archives with real-time sensor information from the city, viewed through 2D and 3D representations of it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sciweavers.org/node/165780",
+            "title": "Digital City Kyoto: Towards a Social Information Infrastructure"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013-12",
+          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
+            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09-27",
+          "event": "imec and TNO launch a digital twin of Antwerp as a city pilot, combining real-time air quality and traffic sensor data with models to predict the effects of planned measures.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.imec-int.com/en/articles/imec-and-tno-launch-digital-twin-of-the-city-of-antwerp",
+            "title": "Imec and TNO launch digital twin of the city of Antwerp"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-01",
+          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
+          "confidence": "low",
+          "source": {
+            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
+            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
     "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4": {
       "level": 9,
       "description": [
+        "It is fully proven, and it is in mainstream use: 32% of adults in countries with digital ID systems.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "At enrollment, an official system records personal details such as name and birth data, along with biometrics. It compares the new biometrics with its database to catch a second registration by the same person. The system then issues a number or credential, which a digital version lets the holder use to prove identity remotely.",
         "Public and private services use it to check that people are who they say they are. Some people have faint fingerprint ridges or other weak biometric features, which makes enrollment difficult. Searching for duplicates also gets harder as the database grows."
       ],
@@ -7027,6 +7185,8 @@
         "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The digital twin takes in data from sensors and network equipment to track traffic and the health of components. Its models capture both how the parts are connected and how they behave over time. Machine learning studies past data to predict failures and suggest better routes for traffic.",
         "Operators use it to try a proposed change in simulation before touching the real network, so a mistake there does not cause an outage. It also supports maintenance ahead of failures and automated repair of faults."
       ],
@@ -7144,112 +7304,38 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
-    },
-    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
-      "level": 8,
-      "explainer": "digital-twin-cities-regions",
-      "explainer_text": {
-        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
-        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+    }
+  },
+  "compare_finding": {
+    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "line": "Overnight stays per resident",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-amsterdam": {
+        "from": 21.299,
+        "to": 23.755
       },
-      "description": [
-        "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
-        "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1991",
-          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_twin",
-            "title": "Digital twin"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1999",
-          "event": "Ishida and colleagues propose Digital City Kyoto: an information layer combining web archives with real-time sensor information from the city, viewed through 2D and 3D representations of it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sciweavers.org/node/165780",
-            "title": "Digital City Kyoto: Towards a Social Information Infrastructure"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2013-12",
-          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
-            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-03",
-          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
-            "title": "5 things to know about Virtual Singapore"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09-27",
-          "event": "imec and TNO launch a digital twin of Antwerp as a city pilot, combining real-time air quality and traffic sensor data with models to predict the effects of planned measures.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.imec-int.com/en/articles/imec-and-tno-launch-digital-twin-of-the-city-of-antwerp",
-            "title": "Imec and TNO launch digital twin of the city of Antwerp"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2021-01",
-          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
-          "confidence": "low",
-          "source": {
-            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
-            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
+      "austria-vienna": {
+        "from": 9.275,
+        "to": 9.905
+      },
+      "france-paris": {
+        "from": 17.558,
+        "to": 20.304
+      },
+      "us-nyc": {
+        "from": 4.654,
+        "to": 4.438
+      },
+      "japan-tokyo": {
+        "from": 5.64,
+        "to": 7.579
+      },
+      "uae-dubai-city": {
+        "from": 9.568,
+        "to": 9.793
+      }
     }
   }
 }
