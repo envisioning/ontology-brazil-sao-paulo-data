@@ -5800,6 +5800,16 @@
           }
         },
         {
+          "level": 5,
+          "reached_on": "1963",
+          "event": "A live attenuated dengue-1 vaccine was given to 562 adolescent and adult males in Puerto Rico during a dengue-3 epidemic.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://academic.oup.com/cid/article/74/1/156/6206739",
+            "title": "Is Dengue Vaccine Protection Possible?"
+          }
+        },
+        {
           "level": 6,
           "reached_on": "1992",
           "event": "An investigational live attenuated tetravalent dengue vaccine was given to 140 Thai children aged 4 to 15 in trials running from 1992 to 1997.",
@@ -6125,6 +6135,84 @@
         }
       ]
     },
+    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {
+      "level": 8,
+      "explainer": "mobility-as-a-service-superapps",
+      "explainer_text": {
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
+        "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996",
+          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
+            "title": "Mobility as a service"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2013",
+          "event": "UbiGo trial in Gothenburg: households buy a prepaid bundle of public transit, car sharing, taxi and bike trips in one service for about six months (Go:Smart project).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://its-feed.com/articles/mobility-as-a-service/",
+            "title": "Mobility as a service: what actually stuck"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-10",
+          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
+            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
+        },
+        {
+          "year": 2024,
+          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
+        },
+        {
+          "year": 2025,
+          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
+        }
+      ]
+    },
     "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
       "level": 8,
       "explainer": "sponge-city",
@@ -6230,463 +6318,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
-        }
-      ]
-    },
-    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {
-      "level": 8,
-      "explainer": "mobility-as-a-service-superapps",
-      "explainer_text": {
-        "headline": "One app joins separate transport operators into a single trip with a single payment.",
-        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
-        "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996",
-          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
-            "title": "Mobility as a service"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013",
-          "event": "UbiGo trial in Gothenburg: households buy a prepaid bundle of public transit, car sharing, taxi and bike trips in one service for about six months (Go:Smart project).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://its-feed.com/articles/mobility-as-a-service/",
-            "title": "Mobility as a service: what actually stuck"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-10",
-          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
-            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
-        },
-        {
-          "year": 2024,
-          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
-          "verdict": null,
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
-        },
-        {
-          "year": 2025,
-          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
-          "verdict": null,
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
-        }
-      ]
-    },
-    "tech:algorithmic-bias-detection-19ea0773-ec40-4d75-ae68-509790199806": {
-      "level": 8,
-      "explainer": "algorithmic-bias-detection",
-      "explainer_text": {
-        "headline": "Testing each group separately shows whom a verification system wrongly turns away.",
-        "caption": "The gap can surface before large-scale deployment, so teams can refine the model, adjust thresholds or add human oversight."
-      },
-      "description": [
-        "It works in real use, and it is in mainstream use: 27% of enterprise-scale organizations surveyed globally.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Bias detection runs a model on diverse datasets and scores the results separately for each demographic group. A confusion matrix, a table of right and wrong decisions, shows each group's rate of false rejections and false acceptances. Statistical parity tests compare how often each group receives a given outcome.",
-        "The job is to show whom a system wrongly turns away or lets through, ideally before wide release. With that evidence, a team can retrain the model, adjust its decision thresholds or have people check its decisions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996-01",
-          "event": "CHI '95 workshop report defines a biased computer technology as one that systematically and unfairly discriminates, and names preexisting, technical and emergent bias.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://homepages.cwi.nl/~steven/sigchi/bulletin/1996.1/friedman.html",
-            "title": "Minimizing bias in computer systems (CHI '95 workshop report)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2003-03",
-          "event": "NIST's Face Recognition Vendor Test 2002 measured commercial face recognition performance by demographic group and found that males are easier to recognize than females and older people easier than younger ones.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nist.gov/publications/face-recognition-vendor-test-2002-evaluation-report",
-            "title": "Face Recognition Vendor Test 2002: Evaluation Report"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-10",
-          "event": "FairTest, a tool that tests data-driven applications for unwarranted associations with race or gender, was applied to four applications and found uneven error rates and offensive labels.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1510.02377",
-            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-02-23",
-          "event": "Gender Shades audited three commercial gender classifiers by skin type and gender and found error rates up to 34.7% for darker-skinned women.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
-            "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-05-02",
-          "event": "Facebook reported that it had used its Fairness Flow bias tool on its own job recommendation system and had integrated it into its internal machine-learning platform for engineers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.theringer.com/2018/05/03/tech/facebook-f8-ethics-ai-scandal",
-            "title": "Facebook's Future Is Dogged by Its Recent History"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-09-19",
-          "event": "IBM launched a paid cloud service that monitors AI systems at run time to detect bias and explain automated decisions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2018/09/19/ibm-launches-cloud-tool-to-detect-ai-bias-and-explain-automated-decisions/",
-            "title": "IBM launches cloud tool to detect AI bias and explain automated decisions"
-          }
-        }
-      ]
-    },
-    "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
-      "level": 9,
-      "description": [
-        "It is fully proven, but use is still limited to pilots.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Inlet shafts take water that a river or sewer cannot carry and drop it into a large tunnel or reservoir deep below the streets. The water is held there or moved elsewhere. After the peak passes, pumps send it to a river or a treatment plant.",
-        "Building downward adds drainage capacity where the land above is already occupied. The volume is fixed, so sewers overflow again once the tunnel is full. Streets can also still flood when rain exceeds what the older local sewers can take in."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1966",
-          "event": "The City of Chicago proposed the Lawrence Avenue sewer project, a small-scale rock tunnel meant to demonstrate the principles of its Underflow Plan for storing combined sewer and storm overflow in deep tunnels.",
-          "confidence": "high",
-          "source": {
-            "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101RQ0X.TXT",
-            "title": "Combined Sewer Overflow Abatement Technology: A Compilation of Papers (FWQA, June 1970)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1968-10",
-          "event": "St. Anthony Falls Laboratory reported model studies for Chicago's Lawrence Avenue system: drop shafts feeding a deep storm water storage tunnel, and surges in the system under various discharges.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://conservancy.umn.edu/server/api/core/items/633f524e-257b-404f-a239-658e6fe113cb",
-            "title": "Model Studies - Lawrence Avenue Sewer System, City of Chicago"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1980",
-          "event": "The Upper Des Plaines tunnel system, just north of O'Hare Airport, was completed as a pilot for Chicago's deep tunnel plan.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.constructionequipmentguide.com/chicago-discovers-solution-to-water-woes/420?markdown=1",
-            "title": "Chicago Discovers Solution to Water Woes"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1981",
-          "event": "The Upper Des Plaines Tunnel System began operation, the first part of Chicago's Tunnel and Reservoir Plan in real service.",
-          "confidence": "high",
-          "source": {
-            "url": "https://mwrd.org/node/74",
-            "title": "MWRD Tunnel and Reservoir Plan timeline"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-08-01",
-          "event": "MMC Engineering and Gamuda were reported to have won a design and build contract for a combined highway and flood control tunnel in Kuala Lumpur.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tunnelsandtunnelling.com/news/malaysian-award/",
-            "title": "Malaysian award"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024-08-28",
-          "event": "A journal article reports that Chicago, Singapore, Tokyo and Hong Kong use deep tunnel drainage systems and that several Chinese cities have started building and researching them.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2073-4441/16/17/2429",
-            "title": "The Governance and Optimization of Urban Flooding in Dense Urban Areas Utilizing Deep Tunnel Drainage Systems: A Case Study of Guangzhou, China"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "It works in real use, but use is still limited to pilots.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "An automatic train operation system uses sensors and real-time positioning to track the train and watch the line ahead. Artificial intelligence detects obstacles and controls speed and braking. With moving block signaling, each train is surrounded by a safety zone that travels with it, replacing fixed sections of track.",
-        "Driverless running is meant to fit more trains onto existing track, keep timetables more precise and ease driver shortages. The hard limit is the open mainline: the system must cope with mixed traffic, weather, level crossings and shared infrastructure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1883",
-          "event": "Fleeming Jenkin's address 'On Telpherage' set out the principle of moving electric vehicles with no control from on board, as trains with no drivers or guards.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.gutenberg.org/cache/epub/9163/pg9163-images.html",
-            "title": "Scientific American Supplement, December 29, 1883: On Telpherage"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1911",
-          "event": "Plans were agreed for a London Post Office underground railway that was to be a fully automatic electric railway from the outset.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://railwaymagazine.co.uk/?p=14596",
-            "title": "Mail Rail history article"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1914",
-          "event": "The London Post Office built an experimental track on Plumstead Marshes and ran a test train for its crewless automatic electric railway before the First World War stopped the work.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://railwaymagazine.co.uk/?p=14596",
-            "title": null
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
-        }
-      ]
-    },
-    "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c": {
-      "level": 8,
-      "explainer": "smart-city-infrastructure-networks",
-      "explainer_text": {
-        "headline": "A shared network lets separate city systems respond to an emergency together.",
-        "caption": "City management can move from reacting toward predicting problems, though widespread adoption is still developing."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "A smart city network links sensors and city systems through fiber, cellular connections and protocols for connected devices. Readings on traffic, energy use or air quality flow to shared platforms, while some processing happens near the sensors. Common protocols and open programming interfaces let old and new systems read each other's data.",
-        "Such a network lets departments that otherwise work separately respond together, for example by rerouting traffic and public transport during an emergency. The limit is interoperability: a system that cannot exchange data with the others stays outside the shared picture."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1999-08",
-          "event": "Digital City Kyoto Experiment Forum formed by universities, local government and companies. Demonstration experiments began that combined real-time sensor data (bus positions from over 300 sensors on 600+ buses, traffic, weather, fire station video) in one city information layer.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_City_Kyoto",
-            "title": "Digital City Kyoto"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2006-09",
-          "event": "New York City awarded its citywide wireless network after a pilot implementation in lower Manhattan in which equipment was tested; the network was meant to serve first responders, transportation staff and other city agencies.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.govcon.com/doc/northrop-grumman-wins-500m-new-york-city-broa-0001",
-            "title": "Northrop Grumman Wins $500M New York City Broadband Contract"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2011-06-06",
-          "event": "IBM released the Intelligent Operations Center for Smarter Cities as a product that gives a unified real-time view across city departments and agencies. Pricing depends on integration scope and city size.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://route-fifty.com/infrastructure/2011/06/ibm-puts-its-smart-city-technology-in-one-package/282820",
-            "title": "IBM puts its 'smart city' technology in one package"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Smart infrastructure becomes mainstream from 2025 onward (open-ended band)",
-          "verdict": null,
-          "about": {
-            "title": "Smart infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-094"
-        }
-      ]
-    },
-    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 8,
-      "explainer": "digital-twin-water-networks",
-      "explainer_text": {
-        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
-        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
-        "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1936-11",
-          "event": "Hardy Cross at the University of Illinois publishes an iterative method for calculating flows in pipe networks, the principle behind computer models of water distribution.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hardy_Cross_method",
-            "title": "Hardy Cross method"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1975",
-          "event": "Fallside and Perry propose on-line hierarchical control of a water supply network on a central computer, with pumping control, demand forecasting and anomalous-load detection, linked to the plant by telemetry.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1049/piee.1975.0121",
-            "title": "Hierarchial model for water-supply-system control"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1984",
-          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
-            "title": "On-line monitoring of water distribution networks"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1989-07",
-          "event": "Coulbeck and Orr report a real-time control scheme with complete system simulation, implemented as part of the management facility of a UK city water distribution network.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://api.openaire.eu/search/publications?doi=10.1016/S1474-6670(17)54416-X&format=json",
-            "title": "Real-Time Optimized Control of a Water Distribution System"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
-            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2011",
-          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
-            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         }
       ]
     },
@@ -6822,6 +6453,256 @@
         }
       ]
     },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "An automatic train operation system uses sensors and real-time positioning to track the train and watch the line ahead. Artificial intelligence detects obstacles and controls speed and braking. With moving block signaling, each train is surrounded by a safety zone that travels with it, replacing fixed sections of track.",
+        "Driverless running is meant to fit more trains onto existing track, keep timetables more precise and ease driver shortages. The hard limit is the open mainline: the system must cope with mixed traffic, weather, level crossings and shared infrastructure."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1883",
+          "event": "Fleeming Jenkin's address 'On Telpherage' set out the principle of moving electric vehicles with no control from on board, as trains with no drivers or guards.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gutenberg.org/cache/epub/9163/pg9163-images.html",
+            "title": "Scientific American Supplement, December 29, 1883: On Telpherage"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1911",
+          "event": "Plans were agreed for a London Post Office underground railway that was to be a fully automatic electric railway from the outset.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://railwaymagazine.co.uk/?p=14596",
+            "title": "Mail Rail history article"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1914",
+          "event": "The London Post Office built an experimental track on Plumstead Marshes and ran a test train for its crewless automatic electric railway before the First World War stopped the work.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://railwaymagazine.co.uk/?p=14596",
+            "title": null
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
+    "tech:algorithmic-bias-detection-19ea0773-ec40-4d75-ae68-509790199806": {
+      "level": 8,
+      "explainer": "algorithmic-bias-detection",
+      "explainer_text": {
+        "headline": "Testing each group separately shows whom a verification system wrongly turns away.",
+        "caption": "The gap can surface before large-scale deployment, so teams can refine the model, adjust thresholds or add human oversight."
+      },
+      "description": [
+        "It works in real use, and it is in mainstream use: 27% of enterprise-scale organizations surveyed globally.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Bias detection runs a model on diverse datasets and scores the results separately for each demographic group. A confusion matrix, a table of right and wrong decisions, shows each group's rate of false rejections and false acceptances. Statistical parity tests compare how often each group receives a given outcome.",
+        "The job is to show whom a system wrongly turns away or lets through, ideally before wide release. With that evidence, a team can retrain the model, adjust its decision thresholds or have people check its decisions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996-01",
+          "event": "CHI '95 workshop report defines a biased computer technology as one that systematically and unfairly discriminates, and names preexisting, technical and emergent bias.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://homepages.cwi.nl/~steven/sigchi/bulletin/1996.1/friedman.html",
+            "title": "Minimizing bias in computer systems (CHI '95 workshop report)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2003-03",
+          "event": "NIST's Face Recognition Vendor Test 2002 measured commercial face recognition performance by demographic group and found that males are easier to recognize than females and older people easier than younger ones.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nist.gov/publications/face-recognition-vendor-test-2002-evaluation-report",
+            "title": "Face Recognition Vendor Test 2002: Evaluation Report"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2015-10",
+          "event": "FairTest, a tool that tests data-driven applications for unwarranted associations with race or gender, was applied to four applications and found uneven error rates and offensive labels.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1510.02377",
+            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-02-23",
+          "event": "Gender Shades audited three commercial gender classifiers by skin type and gender and found error rates up to 34.7% for darker-skinned women.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+            "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-05-02",
+          "event": "Facebook reported that it had used its Fairness Flow bias tool on its own job recommendation system and had integrated it into its internal machine-learning platform for engineers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.theringer.com/2018/05/03/tech/facebook-f8-ethics-ai-scandal",
+            "title": "Facebook's Future Is Dogged by Its Recent History"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-09-19",
+          "event": "IBM launched a paid cloud service that monitors AI systems at run time to detect bias and explain automated decisions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/2018/09/19/ibm-launches-cloud-tool-to-detect-ai-bias-and-explain-automated-decisions/",
+            "title": "IBM launches cloud tool to detect AI bias and explain automated decisions"
+          }
+        }
+      ]
+    },
+    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
+      "level": 8,
+      "explainer": "digital-twin-water-networks",
+      "explainer_text": {
+        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
+        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
+        "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1936-11",
+          "event": "Hardy Cross at the University of Illinois publishes an iterative method for calculating flows in pipe networks, the principle behind computer models of water distribution.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hardy_Cross_method",
+            "title": "Hardy Cross method"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1975",
+          "event": "Fallside and Perry propose on-line hierarchical control of a water supply network on a central computer, with pumping control, demand forecasting and anomalous-load detection, linked to the plant by telemetry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1049/piee.1975.0121",
+            "title": "Hierarchial model for water-supply-system control"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1984",
+          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
+            "title": "On-line monitoring of water distribution networks"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1989-07",
+          "event": "Coulbeck and Orr report a real-time control scheme with complete system simulation, implemented as part of the management facility of a UK city water distribution network.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://api.openaire.eu/search/publications?doi=10.1016/S1474-6670(17)54416-X&format=json",
+            "title": "Real-Time Optimized Control of a Water Distribution System"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
+            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
+            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
     "tech:humanoid-robots-39f65690-be4f-4e5e-a8f6-b416c8f06a14": {
       "level": 6,
       "explainer": "humanoid-robots",
@@ -6830,7 +6711,8 @@
         "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
       },
       "description": [
-        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "A full prototype has been shown to work.",
+        "No record yet: Adoption.",
         "Cameras and force sensors tell a humanoid robot what surrounds it and how hard it is gripping. AI models, trained on human demonstrations and in simulation, turn a task or spoken instruction into planned movements. Motors in the torso, arms and legs carry these out, while some designs move on wheels instead.",
         "Such robots are meant for repetitive or dangerous work, such as moving parts and inspection, without rebuilding the workplace around a fixed machine. For two-legged designs the limit is balance: the body must stay upright while it walks and carries loads, especially near people."
       ],
@@ -6907,7 +6789,8 @@
         "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
       },
       "description": [
-        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "A full prototype has been shown to work.",
+        "No record yet: Adoption.",
         "Cameras and force sensors tell a humanoid robot what surrounds it and how hard it is gripping. AI models, trained on human demonstrations and in simulation, turn a task or spoken instruction into planned movements. Motors in the torso, arms and legs carry these out, while some designs move on wheels instead.",
         "Such robots are meant for repetitive or dangerous work, such as moving parts and inspection, without rebuilding the workplace around a fixed machine. For two-legged designs the limit is balance: the body must stay upright while it walks and carries loads, especially near people."
       ],
@@ -6973,6 +6856,64 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
+        }
+      ]
+    },
+    "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c": {
+      "level": 8,
+      "explainer": "smart-city-infrastructure-networks",
+      "explainer_text": {
+        "headline": "A shared network lets separate city systems respond to an emergency together.",
+        "caption": "City management can move from reacting toward predicting problems, though widespread adoption is still developing."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "A smart city network links sensors and city systems through fiber, cellular connections and protocols for connected devices. Readings on traffic, energy use or air quality flow to shared platforms, while some processing happens near the sensors. Common protocols and open programming interfaces let old and new systems read each other's data.",
+        "Such a network lets departments that otherwise work separately respond together, for example by rerouting traffic and public transport during an emergency. The limit is interoperability: a system that cannot exchange data with the others stays outside the shared picture."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1999-08",
+          "event": "Digital City Kyoto Experiment Forum formed by universities, local government and companies. Demonstration experiments began that combined real-time sensor data (bus positions from over 300 sensors on 600+ buses, traffic, weather, fire station video) in one city information layer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_City_Kyoto",
+            "title": "Digital City Kyoto"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2006-09",
+          "event": "New York City awarded its citywide wireless network after a pilot implementation in lower Manhattan in which equipment was tested; the network was meant to serve first responders, transportation staff and other city agencies.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.govcon.com/doc/northrop-grumman-wins-500m-new-york-city-broa-0001",
+            "title": "Northrop Grumman Wins $500M New York City Broadband Contract"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-06-06",
+          "event": "IBM released the Intelligent Operations Center for Smarter Cities as a product that gives a unified real-time view across city departments and agencies. Pricing depends on integration scope and city size.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/infrastructure/2011/06/ibm-puts-its-smart-city-technology-in-one-package/282820",
+            "title": "IBM puts its 'smart city' technology in one package"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Smart infrastructure becomes mainstream from 2025 onward (open-ended band)",
+          "verdict": null,
+          "about": {
+            "title": "Smart infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-094"
         }
       ]
     },
@@ -7177,6 +7118,77 @@
         }
       ]
     },
+    "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
+      "level": 9,
+      "description": [
+        "It is fully proven, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Inlet shafts take water that a river or sewer cannot carry and drop it into a large tunnel or reservoir deep below the streets. The water is held there or moved elsewhere. After the peak passes, pumps send it to a river or a treatment plant.",
+        "Building downward adds drainage capacity where the land above is already occupied. The volume is fixed, so sewers overflow again once the tunnel is full. Streets can also still flood when rain exceeds what the older local sewers can take in."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1966",
+          "event": "The City of Chicago proposed the Lawrence Avenue sewer project, a small-scale rock tunnel meant to demonstrate the principles of its Underflow Plan for storing combined sewer and storm overflow in deep tunnels.",
+          "confidence": "high",
+          "source": {
+            "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101RQ0X.TXT",
+            "title": "Combined Sewer Overflow Abatement Technology: A Compilation of Papers (FWQA, June 1970)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1968-10",
+          "event": "St. Anthony Falls Laboratory reported model studies for Chicago's Lawrence Avenue system: drop shafts feeding a deep storm water storage tunnel, and surges in the system under various discharges.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://conservancy.umn.edu/server/api/core/items/633f524e-257b-404f-a239-658e6fe113cb",
+            "title": "Model Studies - Lawrence Avenue Sewer System, City of Chicago"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1980",
+          "event": "The Upper Des Plaines tunnel system, just north of O'Hare Airport, was completed as a pilot for Chicago's deep tunnel plan.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.constructionequipmentguide.com/chicago-discovers-solution-to-water-woes/420?markdown=1",
+            "title": "Chicago Discovers Solution to Water Woes"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1981",
+          "event": "The Upper Des Plaines Tunnel System began operation, the first part of Chicago's Tunnel and Reservoir Plan in real service.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mwrd.org/node/74",
+            "title": "MWRD Tunnel and Reservoir Plan timeline"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-08-01",
+          "event": "MMC Engineering and Gamuda were reported to have won a design and build contract for a combined highway and flood control tunnel in Kuala Lumpur.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tunnelsandtunnelling.com/news/malaysian-award/",
+            "title": "Malaysian award"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024-08-28",
+          "event": "A journal article reports that Chicago, Singapore, Tokyo and Hong Kong use deep tunnel drainage systems and that several Chinese cities have started building and researching them.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2073-4441/16/17/2429",
+            "title": "The Governance and Optimization of Urban Flooding in Dense Urban Areas Utilizing Deep Tunnel Drainage Systems: A Case Study of Guangzhou, China"
+          }
+        }
+      ]
+    },
     "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
       "level": 8,
       "explainer": "network-digital-twin",
@@ -7307,7 +7319,7 @@
     }
   },
   "compare_finding": {
-    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "text": "New York has 4.6% fewer overnight stays per resident than in 2019, Tokyo 34% more.",
     "line": "Overnight stays per resident",
     "since": 2019,
     "share": false,
